@@ -1,0 +1,53 @@
+[
+ {
+  "name": "int8",
+  "bytes": 132,
+  "eps_max": 41.0,
+  "eps_median": 1.9,
+  "bound_violation": 0.0,
+  "global_gap_ok": 0.0,
+  "fixed_rerank": {
+   "10": 0.9918,
+   "50": 1.0,
+   "100": 1.0
+  },
+  "certified_share": 1.0,
+  "mean_rerank": 17.7,
+  "recall_certified": 1.0,
+  "recall_all": 1.0
+ },
+ {
+  "name": "PQ32",
+  "bytes": 36,
+  "eps_max": 156.1,
+  "eps_median": 62.5,
+  "bound_violation": 0.0,
+  "global_gap_ok": 0.0,
+  "fixed_rerank": {
+   "10": 0.7428,
+   "50": 0.9946,
+   "100": 1.0
+  },
+  "certified_share": 0.13,
+  "mean_rerank": 961.4,
+  "recall_certified": 1.0,
+  "recall_all": 1.0
+ },
+ {
+  "name": "PQ16",
+  "bytes": 20,
+  "eps_max": 210.7,
+  "eps_median": 101.6,
+  "bound_violation": 0.0,
+  "global_gap_ok": 0.0,
+  "fixed_rerank": {
+   "10": 0.5988,
+   "50": 0.9536,
+   "100": 0.9884
+  },
+  "certified_share": 0.01,
+  "mean_rerank": 998.6,
+  "recall_certified": 1.0,
+  "recall_all": 1.0
+ }
+]

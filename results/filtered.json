@@ -1,0 +1,130 @@
+{
+ "filters": {
+  "rows": [
+   {
+    "s": 0.5,
+    "pre": {
+     "recall": 0.9998,
+     "ms": 7.099,
+     "ndist": 50000.0
+    },
+    "post": {
+     "recall": 0.9376,
+     "ms": 0.054,
+     "k_fetched": 40
+    },
+    "in_graph": {
+     "recall": 0.9942,
+     "ms": 0.124,
+     "ndist": 1833.1
+    }
+   },
+   {
+    "s": 0.1,
+    "pre": {
+     "recall": 0.9998,
+     "ms": 1.693,
+     "ndist": 10000.0
+    },
+    "post": {
+     "recall": 0.9904,
+     "ms": 0.267,
+     "k_fetched": 200
+    },
+    "in_graph": {
+     "recall": 0.9996,
+     "ms": 0.478,
+     "ndist": 5850.5
+    }
+   },
+   {
+    "s": 0.02,
+    "pre": {
+     "recall": 1.0,
+     "ms": 0.342,
+     "ndist": 2000.0
+    },
+    "post": {
+     "recall": 0.9992,
+     "ms": 0.772,
+     "k_fetched": 1000
+    },
+    "in_graph": {
+     "recall": 1.0,
+     "ms": 1.584,
+     "ndist": 16240.8
+    }
+   },
+   {
+    "s": 0.005,
+    "pre": {
+     "recall": 1.0,
+     "ms": 0.104,
+     "ndist": 500.0
+    },
+    "post": {
+     "recall": 0.9992,
+     "ms": 2.58,
+     "k_fetched": 4000
+    },
+    "in_graph": {
+     "recall": 1.0,
+     "ms": 4.827,
+     "ndist": 33409.1
+    }
+   }
+  ],
+  "c0": 916.5,
+  "crossover_A": 0.0957,
+  "c": 1268.9,
+  "a": 0.632,
+  "crossover_B": 0.0689
+ },
+ "deletes": [
+  {
+   "f": 0.1,
+   "tombstone": {
+    "recall": 0.987,
+    "ndist": 1189.7
+   },
+   "hard_delete": {
+    "recall": 0.9752,
+    "ndist": 997.5
+   },
+   "rebuild": {
+    "recall": 0.985,
+    "ndist": 1081.4
+   }
+  },
+  {
+   "f": 0.3,
+   "tombstone": {
+    "recall": 0.99,
+    "ndist": 1433.3
+   },
+   "hard_delete": {
+    "recall": 0.9584,
+    "ndist": 793.0
+   },
+   "rebuild": {
+    "recall": 0.983,
+    "ndist": 1048.0
+   }
+  },
+  {
+   "f": 0.5,
+   "tombstone": {
+    "recall": 0.9946,
+    "ndist": 1849.6
+   },
+   "hard_delete": {
+    "recall": 0.9184,
+    "ndist": 587.7
+   },
+   "rebuild": {
+    "recall": 0.9882,
+    "ndist": 1004.1
+   }
+  }
+ ]
+}

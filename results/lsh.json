@@ -1,0 +1,65 @@
+{
+ "collision": [
+  {
+   "theta": 0.71,
+   "measured": 0.7733,
+   "theory": 0.774,
+   "pairs": 2011
+  },
+  {
+   "theta": 1.056,
+   "measured": 0.6621,
+   "theory": 0.6638,
+   "pairs": 93088
+  },
+  {
+   "theta": 1.364,
+   "measured": 0.5635,
+   "theory": 0.5657,
+   "pairs": 21994
+  },
+  {
+   "theta": 1.636,
+   "measured": 0.4792,
+   "theory": 0.4794,
+   "pairs": 2895
+  }
+ ],
+ "tables": [
+  {
+   "b": 4,
+   "L": 8,
+   "recall": 0.8787,
+   "predicted": 0.8633,
+   "scanned": 0.5424
+  },
+  {
+   "b": 6,
+   "L": 16,
+   "recall": 0.8132,
+   "predicted": 0.8237,
+   "scanned": 0.3326
+  },
+  {
+   "b": 8,
+   "L": 32,
+   "recall": 0.8063,
+   "predicted": 0.7921,
+   "scanned": 0.2288
+  },
+  {
+   "b": 8,
+   "L": 64,
+   "recall": 0.9492,
+   "predicted": 0.9457,
+   "scanned": 0.3797
+  },
+  {
+   "b": 10,
+   "L": 64,
+   "recall": 0.7623,
+   "predicted": 0.7641,
+   "scanned": 0.1391
+  }
+ ]
+}

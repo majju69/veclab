@@ -1,0 +1,150 @@
+{
+ "thresholds": [
+  {
+   "alpha": 0.2,
+   "tau": 0.8,
+   "test_false_hit": 0.1946,
+   "test_dup_recall": 0.7626,
+   "test_hits": 17195
+  },
+  {
+   "alpha": 0.1,
+   "tau": 0.945,
+   "test_false_hit": 0.077,
+   "test_dup_recall": 0.233,
+   "test_hits": 4584
+  },
+  {
+   "alpha": 0.05,
+   "tau": null
+  }
+ ],
+ "model": [
+  {
+   "s": 0.8,
+   "capacity": 500,
+   "predicted": 0.2513,
+   "hit": 0.2539,
+   "false_hit": 0.001,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 0.8,
+   "capacity": 2000,
+   "predicted": 0.4285,
+   "hit": 0.4392,
+   "false_hit": 0.0008,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 0.8,
+   "capacity": 8000,
+   "predicted": 0.701,
+   "hit": 0.7202,
+   "false_hit": 0.0019,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.0,
+   "capacity": 500,
+   "predicted": 0.5081,
+   "hit": 0.5309,
+   "false_hit": 0.0003,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.0,
+   "capacity": 2000,
+   "predicted": 0.663,
+   "hit": 0.6868,
+   "false_hit": 0.0,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.0,
+   "capacity": 8000,
+   "predicted": 0.8306,
+   "hit": 0.8488,
+   "false_hit": 0.0007,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.2,
+   "capacity": 500,
+   "predicted": 0.7636,
+   "hit": 0.7782,
+   "false_hit": 0.0001,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.2,
+   "capacity": 2000,
+   "predicted": 0.8549,
+   "hit": 0.8743,
+   "false_hit": 0.0001,
+   "cross_tenant": 0.0
+  },
+  {
+   "s": 1.2,
+   "capacity": 8000,
+   "predicted": 0.9268,
+   "hit": 0.9122,
+   "false_hit": 0.0002,
+   "cross_tenant": 0.0
+  }
+ ],
+ "sweep": [
+  {
+   "tau": 0.75,
+   "hit": 0.8134,
+   "false_hit": 0.0188,
+   "cross_tenant": 0.0,
+   "ms": 299.9,
+   "usd_per_1k": 0.373
+  },
+  {
+   "tau": 0.8,
+   "hit": 0.799,
+   "false_hit": 0.0094,
+   "cross_tenant": 0.0,
+   "ms": 321.5,
+   "usd_per_1k": 0.402
+  },
+  {
+   "tau": 0.85,
+   "hit": 0.7798,
+   "false_hit": 0.0037,
+   "cross_tenant": 0.0,
+   "ms": 350.3,
+   "usd_per_1k": 0.44
+  },
+  {
+   "tau": 0.9,
+   "hit": 0.7451,
+   "false_hit": 0.0025,
+   "cross_tenant": 0.0,
+   "ms": 402.4,
+   "usd_per_1k": 0.51
+  },
+  {
+   "tau": 0.95,
+   "hit": 0.7216,
+   "false_hit": 0.0003,
+   "cross_tenant": 0.0,
+   "ms": 437.6,
+   "usd_per_1k": 0.557
+  }
+ ],
+ "tenants": {
+  "shared": {
+   "hit": 0.5691,
+   "false_hit": 0.0007,
+   "cross_tenant": 0.0698
+  },
+  "partitioned": {
+   "hit": 0.5235,
+   "false_hit": 0.0001,
+   "cross_tenant": 0.0
+  }
+ }
+}

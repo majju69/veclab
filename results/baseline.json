@@ -1,0 +1,12 @@
+{
+ "numpy": {
+  "recall": 0.9989,
+  "qps": 185.0
+ },
+ "faiss_flat": {
+  "recall": 0.99935,
+  "qps": 3812.8
+ },
+ "bytes_per_vector": 512,
+ "index_mb": 512.0
+}
